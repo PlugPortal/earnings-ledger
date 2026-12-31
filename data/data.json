@@ -1,0 +1,1744 @@
+{
+ "updated": "2026-12-31",
+ "companies": [
+  {
+   "t": "DANGREF",
+   "name": "Dangote Refinery",
+   "sector": "Oil and gas",
+   "motif": [
+    "tower",
+    0
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 30740,
+    "then": 14180,
+    "chg": null
+   },
+   "pbt": {
+    "now": 6490,
+    "then": -180.8,
+    "chg": null
+   },
+   "pat": {
+    "now": 6460,
+    "then": -180.8,
+    "chg": null
+   },
+   "why": "Swung from a loss a year earlier. Its first results since listing on 1 December 2026.",
+   "src": [
+    {
+     "name": "P.M. News",
+     "url": "https://pmnewsnigeria.com/2026/12/02/dangote-refinery-posts-record-n6-46tn-profit-in-nine-months-as-revenue-hits-n30-7tn/"
+    }
+   ],
+   "ceo": {
+    "name": "David Bird",
+    "url": "https://nairametrics.com/2026/12/27/the-ceos-behind-nigerias-10-biggest-equity-raises-of-2026/",
+    "note": null
+   },
+   "calls": [],
+   "about": "Runs the oil refinery and petrochemical plant at Lekki, Lagos.",
+   "secretary": {
+    "name": "Christian Meseko",
+    "url": "https://www.worldstagenews.com/beyond-the-headline-numbers-how-dangote-refinery-engineered-a-margin-inflection-ahead-of-its-ipo/",
+    "note": "as of December 2026"
+   },
+   "registrar": {
+    "name": "Coronation Registrars",
+    "url": "https://refinery.dangote.com/interim-dividend-page/",
+    "note": null,
+    "email": "customercare@coronationregistrars.com"
+   },
+   "ir": {
+    "name": "ir.refinery@dangote.com",
+    "url": "https://refinery.dangote.com/interim-dividend-page/",
+    "note": null
+   }
+  },
+  {
+   "t": "MTNN",
+   "name": "MTN Nigeria",
+   "sector": "Telecoms",
+   "motif": [
+    "signal",
+    0
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 4613.3,
+    "then": 3731.0,
+    "chg": null
+   },
+   "pbt": null,
+   "pat": {
+    "now": 1165.2,
+    "then": 750.2,
+    "chg": null
+   },
+   "why": "Data revenue rose 35.8%. Fintech fell 25.9% after a pause in airtime credit.",
+   "src": [
+    {
+     "name": "MTN Nigeria results, via Frontier Africa Reports",
+     "url": "https://news.frontierafricareports.com/article/mtn-nigeria-q3-2026-financials"
+    }
+   ],
+   "ceo": {
+    "name": "Karl Toriola",
+    "url": "https://nairametrics.com/2026/11/29/top-10-nmx-100-company-ceos-with-the-largest-followers-on-linkedin/",
+    "note": null
+   },
+   "calls": [
+    {
+     "broker": "Arthur Steven",
+     "date": "2026-12-09",
+     "rating": "Buy",
+     "target": 1806,
+     "was": 1816,
+     "url": "https://nairametrics.com/2026/12/09/brokers-recommend-buying-mtn-access-and-zenith-this-week/"
+    },
+    {
+     "broker": "Blue Marina",
+     "date": "2026-12-09",
+     "rating": "Buy",
+     "target": 1209,
+     "was": null,
+     "url": "https://nairametrics.com/2026/12/09/brokers-recommend-buying-mtn-access-and-zenith-this-week/"
+    },
+    {
+     "broker": "Futureview",
+     "date": "2026-12-09",
+     "rating": "Buy",
+     "target": 950.64,
+     "was": null,
+     "url": "https://nairametrics.com/2026/12/09/brokers-recommend-buying-mtn-access-and-zenith-this-week/"
+    },
+    {
+     "broker": "Meristem",
+     "date": "2026-06-08",
+     "rating": "Buy",
+     "target": 1019,
+     "was": null,
+     "url": "https://nairametrics.com/2026/06/08/five-ngx-stocks-analysts-say-are-worth-buying-in-h2-2026/"
+    },
+    {
+     "broker": "CardinalStone",
+     "date": "2026-03-10",
+     "rating": "Buy",
+     "target": 933.33,
+     "was": null,
+     "url": "https://nairametrics.com/2026/03/10/mtn-stock-receives-new-buy-rating-target-price-from-cardinalstone/"
+    }
+   ],
+   "about": "Mobile calls, data and mobile money.",
+   "secretary": {
+    "name": "Uto Ukpanah",
+    "url": "https://nairametrics.com/2026/04/30/meet-company-secretaries-of-the-top-10-largest-ngx-companies-by-market-cap/",
+    "note": "as of April 2026"
+   },
+   "registrar": {
+    "name": "Coronation Registrars",
+    "url": "https://nairametrics.com/2026/05/15/see-the-registrars-handling-may-2026-dividend-payments/",
+    "note": null,
+    "email": "customercare@coronationregistrars.com"
+   },
+   "ir": {
+    "name": "investorrelations.ng@mtn.com",
+    "url": "https://news.frontierafricareports.com/article/mtn-nigeria-q3-2026-financials",
+    "note": null
+   }
+  },
+  {
+   "t": "DANGCEM",
+   "name": "Dangote Cement",
+   "sector": "Cement",
+   "motif": [
+    "brick",
+    0
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 3770,
+    "then": null,
+    "chg": 19.6
+   },
+   "pbt": {
+    "now": 1470,
+    "then": 1040,
+    "chg": 41.5
+   },
+   "pat": {
+    "now": 974.79,
+    "then": 743.26,
+    "chg": null
+   },
+   "why": "Finance costs fell 58%, though a higher tax rate held back net profit.",
+   "src": [
+    {
+     "name": "Nairametrics",
+     "url": "https://nairametrics.com/2026/10/28/dangote-cements-9m-pre-tax-profit-jumps-41-5-to-n1-47-trillion-as-finance-costs-fall-58/"
+    }
+   ],
+   "ceo": {
+    "name": "Arvind Pathak",
+    "url": "https://nairametrics.com/2026/09/06/meet-10-ceos-behind-africas-most-valuable-listed-companies/",
+    "note": "as of September 2026"
+   },
+   "calls": [],
+   "about": "Makes cement in Nigeria and other African countries.",
+   "secretary": {
+    "name": "Edward Imoedemhe",
+    "url": "https://www.worldstagenews.com/dangote-cement-schedules-2026-financial-statements-board-meeting-announces-closed-trading-period/",
+    "note": "as of December 2026"
+   },
+   "registrar": {
+    "name": "Coronation Registrars",
+    "url": "https://cement.dangote.com/wp-content/uploads/2025/05/Dangote-Cement-FY-2024-Annual-Report-Corporate-Governance.pdf",
+    "note": "as of the 2024 annual report",
+    "email": "customercare@coronationregistrars.com"
+   },
+   "ir": null
+  },
+  {
+   "t": "FIRSTHOLDCO",
+   "name": "First HoldCo",
+   "sector": "Banks",
+   "motif": [
+    "cowrie",
+    0
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 2870,
+    "then": null,
+    "chg": 8.8
+   },
+   "pbt": {
+    "now": 911.24,
+    "then": 566.54,
+    "chg": null
+   },
+   "pat": {
+    "now": 744.45,
+    "then": 450.87,
+    "chg": null
+   },
+   "why": "Profit grew much faster than income, helped by more fees and other non-interest earnings.",
+   "src": [
+    {
+     "name": "The Daily Circular",
+     "url": "https://thedailycircular.ng/2026/10/24/first-holdco-shares-rally/"
+    },
+    {
+     "name": "ThisDay",
+     "url": "https://www.thisdaylive.com/2026/10/26/firstholdco-reports-n911bn-profit-before-tax-in-9-months-2026-reinforcing-profitability-and-resilience/"
+    }
+   ],
+   "ceo": {
+    "name": "Wale Oyedeji",
+    "url": "https://nairametrics.com/2026/12/27/the-ceos-behind-nigerias-10-biggest-equity-raises-of-2026/",
+    "note": null
+   },
+   "calls": [],
+   "about": "The group behind First Bank of Nigeria.",
+   "secretary": {
+    "name": "Abiola Baruwa",
+    "url": "https://dailytrust.com/firstbank-board-extends-ceos-tenure-by-3-years/",
+    "note": "as of December 2026"
+   },
+   "registrar": null,
+   "ir": null
+  },
+  {
+   "t": "ZENITHBANK",
+   "name": "Zenith Bank",
+   "sector": "Banks",
+   "motif": [
+    "cowrie",
+    1
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 2870,
+    "then": 3370,
+    "chg": -15.02
+   },
+   "pbt": {
+    "now": 928.8,
+    "then": 917.41,
+    "chg": null
+   },
+   "pat": {
+    "now": 675.83,
+    "then": 764.2,
+    "chg": null
+   },
+   "why": "Bad-loan charges fell 70.5%, but trading losses and a bigger tax bill cut net profit.",
+   "src": [
+    {
+     "name": "Nairametrics",
+     "url": "https://nairametrics.com/2026/10/30/zenith-bank-posts-n928-8-billion-pre-tax-profit-as-impairment-charges-fall-70-5/"
+    }
+   ],
+   "ceo": {
+    "name": "Adaora Umeoji",
+    "url": "https://nairametrics.com/2026/12/10/the-most-powerful-people-controlling-nigerian-banks/",
+    "note": null
+   },
+   "calls": [
+    {
+     "broker": "Vetiva",
+     "date": "2026-12-09",
+     "rating": "Buy",
+     "target": 151,
+     "was": null,
+     "url": "https://nairametrics.com/2026/12/09/brokers-recommend-buying-mtn-access-and-zenith-this-week/"
+    },
+    {
+     "broker": "Blue Marina",
+     "date": "2026-12-09",
+     "rating": "Buy",
+     "target": 137.24,
+     "was": null,
+     "url": "https://nairametrics.com/2026/12/09/brokers-recommend-buying-mtn-access-and-zenith-this-week/"
+    },
+    {
+     "broker": "Futureview",
+     "date": "2026-12-09",
+     "rating": "Buy",
+     "target": 136.58,
+     "was": 147.88,
+     "url": "https://nairametrics.com/2026/12/09/brokers-recommend-buying-mtn-access-and-zenith-this-week/"
+    },
+    {
+     "broker": "Arthur Steven",
+     "date": "2026-12-09",
+     "rating": "Buy",
+     "target": 114,
+     "was": 133,
+     "url": "https://nairametrics.com/2026/12/09/brokers-recommend-buying-mtn-access-and-zenith-this-week/"
+    }
+   ],
+   "about": "Banking for companies and individuals.",
+   "secretary": {
+    "name": "Michael Osilama Otu",
+    "url": "https://www.worldstagenews.com/zenith-bank-schedules-board-meeting-for-q3-2026-financials-declares-closed-period/",
+    "note": "as of September 2026"
+   },
+   "registrar": {
+    "name": "Veritas Registrars",
+    "url": "https://nairametrics.com/2026/05/15/see-the-registrars-handling-may-2026-dividend-payments/",
+    "note": null,
+    "email": "enquiry@veritasregistrars.com"
+   },
+   "ir": null
+  },
+  {
+   "t": "GTCO",
+   "name": "GTCO",
+   "sector": "Banks",
+   "motif": [
+    "cowrie",
+    2
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 1630,
+    "then": null,
+    "chg": 3.27
+   },
+   "pbt": {
+    "now": 879.9,
+    "then": 900.8,
+    "chg": null
+   },
+   "pat": {
+    "now": 614.57,
+    "then": 699.64,
+    "chg": null
+   },
+   "why": "Interest costs rose 27.7%, and changes to company tax rules cut net profit.",
+   "src": [
+    {
+     "name": "Nairametrics",
+     "url": "https://nairametrics.com/2026/10/28/gtcos-pre-tax-profit-slips-2-3-to-n879-90-billion-in-9m-2026-as-funding-costs-bite/"
+    },
+    {
+     "name": "ThisDay",
+     "url": "https://www.thisdaylive.com/2026/10/29/gtco-reports-n879-9bn-profit-before-tax-in-nine-months/"
+    }
+   ],
+   "ceo": {
+    "name": "Segun Agbaje",
+    "url": "https://www.thisdaylive.com/2026/10/29/gtco-reports-n879-9bn-profit-before-tax-in-nine-months/",
+    "note": null
+   },
+   "calls": [
+    {
+     "broker": "Arthur Steven",
+     "date": "2026-12-26",
+     "rating": "Hold",
+     "target": 106,
+     "was": null,
+     "url": "https://nairametrics.com/2026/12/26/stockbrokers-list-5-bank-stocks-they-think-will-boom-in-2027/"
+    },
+    {
+     "broker": "Blue Marina",
+     "date": "2026-12-09",
+     "rating": "Buy",
+     "target": 147.15,
+     "was": null,
+     "url": "https://nairametrics.com/2026/12/09/brokers-recommend-buying-mtn-access-and-zenith-this-week/"
+    },
+    {
+     "broker": "Futureview",
+     "date": "2026-12-09",
+     "rating": "Buy",
+     "target": 142.18,
+     "was": null,
+     "url": "https://nairametrics.com/2026/12/09/brokers-recommend-buying-mtn-access-and-zenith-this-week/"
+    }
+   ],
+   "about": "The group behind Guaranty Trust Bank.",
+   "secretary": {
+    "name": "Erhi Obebeduo",
+    "url": "https://www.worldstagenews.com/gtco-sets-january-26-2027-board-meeting-to-consider-fy-2026-audited-accounts-and-dividend/",
+    "note": "as of December 2026"
+   },
+   "registrar": {
+    "name": "DataMax Registrars",
+    "url": "https://gtco-plc.files.svdcdn.com/production/annual-reports/2025-annual-report/GTCO-2025-Annual-Report_2026-04-30-093114_eecj.pdf?dm=1777541474",
+    "note": null
+   },
+   "ir": {
+    "name": "ir@gtcoplc.com",
+    "url": "https://www.gtcoplc.com/investor-relations/shareholder-information",
+    "note": null
+   }
+  },
+  {
+   "t": "ACCESSCORP",
+   "name": "Access Holdings",
+   "sector": "Banks",
+   "motif": [
+    "cowrie",
+    3
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": null,
+   "pbt": {
+    "now": 667.36,
+    "then": 616.25,
+    "chg": null
+   },
+   "pat": {
+    "now": 474.17,
+    "then": 447.55,
+    "chg": null
+   },
+   "why": "Impairment charges dropped 73.5% to ₦92.9bn.",
+   "src": [
+    {
+     "name": "Daily Trust",
+     "url": "https://dailytrust.com/access-holdings-9m-profit-rises-to-n667bn-as-q3-earnings-rebound/"
+    },
+    {
+     "name": "Nairametrics",
+     "url": "https://nairametrics.com/2026/11/02/access-holdings-profit-before-tax-rises-8-3-to-%E2%82%A6667-4-billion-in-9m-2026/"
+    }
+   ],
+   "ceo": {
+    "name": "Innocent Ike",
+    "url": "https://nairametrics.com/2026/12/10/the-most-powerful-people-controlling-nigerian-banks/",
+    "note": null
+   },
+   "calls": [
+    {
+     "broker": "Arthur Steven",
+     "date": "2026-12-09",
+     "rating": "Buy",
+     "target": 60,
+     "was": 70.5,
+     "url": "https://nairametrics.com/2026/12/09/brokers-recommend-buying-mtn-access-and-zenith-this-week/"
+    },
+    {
+     "broker": "Vetiva",
+     "date": "2026-12-09",
+     "rating": "Buy",
+     "target": 44.1,
+     "was": null,
+     "url": "https://nairametrics.com/2026/12/09/brokers-recommend-buying-mtn-access-and-zenith-this-week/"
+    },
+    {
+     "broker": "Blue Marina",
+     "date": "2026-12-09",
+     "rating": "Buy",
+     "target": 40.23,
+     "was": null,
+     "url": "https://nairametrics.com/2026/12/09/brokers-recommend-buying-mtn-access-and-zenith-this-week/"
+    },
+    {
+     "broker": "Futureview",
+     "date": "2026-12-09",
+     "rating": "Buy",
+     "target": 34.55,
+     "was": null,
+     "url": "https://nairametrics.com/2026/12/09/brokers-recommend-buying-mtn-access-and-zenith-this-week/"
+    },
+    {
+     "broker": "CardinalStone",
+     "date": "2026-05-16",
+     "rating": "Buy",
+     "target": 52.14,
+     "was": 45.12,
+     "url": "https://nairametrics.com/2026/05/16/access-holdings-gets-buy-rating-as-cardinalstone-raises-target-price/"
+    }
+   ],
+   "about": "The group behind Access Bank.",
+   "secretary": {
+    "name": "Sunday Ekwochi",
+    "url": "https://www.worldstagenews.com/access-holdings-schedules-board-meeting-for-2026-full-year-results-declares-closed-period/",
+    "note": "as of December 2026"
+   },
+   "registrar": null,
+   "ir": null
+  },
+  {
+   "t": "BUACEMENT",
+   "name": "BUA Cement",
+   "sector": "Cement",
+   "motif": [
+    "brick",
+    1
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 1090,
+    "then": null,
+    "chg": 26.55
+   },
+   "pbt": {
+    "now": 556.7,
+    "then": 338.57,
+    "chg": null
+   },
+   "pat": {
+    "now": 463.1,
+    "then": 289.86,
+    "chg": null
+   },
+   "why": "Nine-month revenue passed ₦1 trillion, with bulk cement sales up sharply.",
+   "src": [
+    {
+     "name": "Nairametrics",
+     "url": "https://nairametrics.com/2026/10/30/bua-cements-nine-month-pre-tax-profit-rises-64-43-as-revenue-crosses-n1-trillion/"
+    }
+   ],
+   "ceo": {
+    "name": "Yusuf Binji",
+    "url": "https://nairametrics.com/2026/09/13/top-10-longest-serving-ceos-on-the-ngx-30/",
+    "note": "as of September 2026"
+   },
+   "calls": [],
+   "about": "Makes cement in Edo and Sokoto states.",
+   "secretary": {
+    "name": "Hauwa Satomi",
+    "url": "https://nairametrics.com/2026/04/30/meet-company-secretaries-of-the-top-10-largest-ngx-companies-by-market-cap/",
+    "note": "as of April 2026"
+   },
+   "registrar": {
+    "name": "Africa Prudential",
+    "url": "https://nairametrics.com/2026/05/15/see-the-registrars-handling-may-2026-dividend-payments/",
+    "note": null,
+    "email": "cxc@africaprudential.com"
+   },
+   "ir": {
+    "name": "investor.relations@buacement.com",
+    "url": "https://www.buacement.com/documents/BUA%20CEMENT%202024%20Annual%20Report%20Interactive%20PDF20250710012523.pdf",
+    "note": "as of the 2024 annual report"
+   }
+  },
+  {
+   "t": "BUAFOODS",
+   "name": "BUA Foods",
+   "sector": "Consumer goods",
+   "motif": [
+    "grain",
+    0
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 1150,
+    "then": 1420,
+    "chg": -19
+   },
+   "pbt": {
+    "now": 480.52,
+    "then": 432.58,
+    "chg": null
+   },
+   "pat": {
+    "now": 450.47,
+    "then": 405.27,
+    "chg": null
+   },
+   "why": "Sales fell with weaker prices, but cheaper production lifted profit anyway.",
+   "src": [
+    {
+     "name": "Investors King",
+     "url": "https://investorsking.com/2026/11/02/bua-foods-profit-rises-11-to-n450-47-billion-despite-19-revenue-decline/"
+    }
+   ],
+   "ceo": {
+    "name": "Ayodele Abioye",
+    "url": "https://nairametrics.com/2026/05/13/ceos-behind-nigerias-most-profitable-manufacturing-companies/",
+    "note": "as of May 2026"
+   },
+   "calls": [],
+   "about": "Sugar, flour, pasta and rice.",
+   "secretary": {
+    "name": "Oluseye Alayande",
+    "url": "https://nairametrics.com/2026/04/30/meet-company-secretaries-of-the-top-10-largest-ngx-companies-by-market-cap/",
+    "note": "as of April 2026"
+   },
+   "registrar": {
+    "name": "Africa Prudential",
+    "url": "https://www.buafoodsplc.com/wp-content/uploads/2025/08/Final-Design-2024_BUAFOODS_AR_02F.pdf",
+    "note": "as of the 2024 annual report",
+    "email": "cxc@africaprudential.com"
+   },
+   "ir": {
+    "name": "ir@buafoodsplc.com",
+    "url": "https://www.buafoodsplc.com/wp-content/uploads/2025/08/Final-Design-2024_BUAFOODS_AR_02F.pdf",
+    "note": "as of the 2024 annual report"
+   }
+  },
+  {
+   "t": "UBA",
+   "name": "UBA",
+   "sector": "Banks",
+   "motif": [
+    "cowrie",
+    4
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 2540,
+    "then": 2470,
+    "chg": 2.8
+   },
+   "pbt": {
+    "now": 502.98,
+    "then": 578.6,
+    "chg": null
+   },
+   "pat": {
+    "now": 401.6,
+    "then": 537.53,
+    "chg": null
+   },
+   "why": "Pre-tax profit fell 13% even though gross earnings rose.",
+   "src": [
+    {
+     "name": "Nairametrics",
+     "url": "https://nairametrics.com/2026/11/21/uba-records-n503-billion-pre-tax-profit-in-9m-2026-down-13-yoy/"
+    }
+   ],
+   "ceo": {
+    "name": "Oliver Alawuba",
+    "url": "https://nairametrics.com/2026/12/10/the-most-powerful-people-controlling-nigerian-banks/",
+    "note": null
+   },
+   "calls": [
+    {
+     "broker": "Blue Marina",
+     "date": "2026-12-26",
+     "rating": "Positive",
+     "target": 60.7,
+     "was": null,
+     "url": "https://nairametrics.com/2026/12/26/stockbrokers-list-5-bank-stocks-they-think-will-boom-in-2027/"
+    },
+    {
+     "broker": "Arthur Steven",
+     "date": "2026-12-26",
+     "rating": "Buy",
+     "target": 57,
+     "was": null,
+     "url": "https://nairametrics.com/2026/12/26/stockbrokers-list-5-bank-stocks-they-think-will-boom-in-2027/"
+    }
+   ],
+   "about": "Banking across Africa.",
+   "secretary": {
+    "name": "Bili Odum",
+    "url": "https://www.worldstagenews.com/uba-schedules-board-meeting-for-2026-audited-results-declares-closed-period/",
+    "note": "as of December 2026"
+   },
+   "registrar": {
+    "name": "Africa Prudential",
+    "url": "https://www.ubagroup.com/wp-content/uploads/2026/05/Notice-of-64th-AGM-2026-Digital.pdf",
+    "note": null,
+    "email": "cxc@africaprudential.com"
+   },
+   "ir": {
+    "name": "investorrelations@ubagroup.com",
+    "url": "https://www.ubagroup.com/wp-content/uploads/2026/05/Notice-of-64th-AGM-2026-Digital.pdf",
+    "note": null
+   }
+  },
+  {
+   "t": "STANBIC",
+   "name": "Stanbic IBTC",
+   "sector": "Banks",
+   "motif": [
+    "cowrie",
+    5
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": null,
+   "pbt": {
+    "now": 531.88,
+    "then": 393.84,
+    "chg": null
+   },
+   "pat": {
+    "now": 370.36,
+    "then": 278.48,
+    "chg": null
+   },
+   "why": "Trading revenue jumped to ₦210bn from ₦24bn.",
+   "src": [
+    {
+     "name": "Nairametrics",
+     "url": "https://nairametrics.com/2026/10/24/stanbic-ibtcs-pre-tax-profit-rises-35-in-9m-2026-sets-n159-86-scrip-dividend-price/"
+    }
+   ],
+   "ceo": {
+    "name": "Chukwuma Nwokocha",
+    "url": "https://nairametrics.com/2025/10/02/stanbic-ibtc-announces-new-group-ceo-chukwuma-nwokocha/",
+    "note": "since October 2025"
+   },
+   "calls": [],
+   "about": "Banking, pensions and wealth management.",
+   "secretary": {
+    "name": "Chidi Okezie",
+    "url": "https://investorsking.com/2026/05/27/stanbic-ibtc-holdings-shareholders-approve-n4-dividend-re-elect-directors-at-14th-agm/",
+    "note": "as of May 2026"
+   },
+   "registrar": {
+    "name": "First Registrars & Investor Services",
+    "url": "https://nairametrics.com/2026/05/15/see-the-registrars-handling-may-2026-dividend-payments/",
+    "note": null
+   },
+   "ir": null
+  },
+  {
+   "t": "HBMNG",
+   "name": "HBM Nigeria (formerly Lafarge Africa)",
+   "sector": "Cement",
+   "motif": [
+    "brick",
+    2
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 928,
+    "then": null,
+    "chg": 19
+   },
+   "pbt": null,
+   "pat": {
+    "now": 272,
+    "then": null,
+    "chg": 31
+   },
+   "why": "Volumes grew over nine months, but planned maintenance cut third-quarter profit by 15%.",
+   "src": [
+    {
+     "name": "Nairametrics",
+     "url": "https://nairametrics.com/2026/11/24/hbm-nigeria-records-19-revenue-growth-pat-rises-31-to-n272bn-in-9m-2026/"
+    }
+   ],
+   "ceo": {
+    "name": "Lolu Alade-Akinyemi",
+    "url": "https://nairametrics.com/2026/11/29/top-10-nmx-100-company-ceos-with-the-largest-followers-on-linkedin/",
+    "note": null
+   },
+   "calls": [],
+   "about": "Makes cement at Sagamu, Ashaka and other plants.",
+   "secretary": {
+    "name": "Adewunmi Alode",
+    "url": "https://nairametrics.com/2026/04/30/meet-company-secretaries-of-the-top-10-largest-ngx-companies-by-market-cap/",
+    "note": "as of April 2026"
+   },
+   "registrar": {
+    "name": "CardinalStone Registrars",
+    "url": "https://cardinalstoneregistrars.com/wp-content/uploads/2026/03/Lafarge%20Africa%20Plc%20-%202025%20Lafarge%20Annual%20Report%20and%20Accounts.pdf",
+    "note": null
+   },
+   "ir": null
+  },
+  {
+   "t": "WEMABANK",
+   "name": "Wema Bank",
+   "sector": "Banks",
+   "motif": [
+    "cowrie",
+    6
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 673.24,
+    "then": 462.0,
+    "chg": null
+   },
+   "pbt": {
+    "now": 258.64,
+    "then": 146.43,
+    "chg": null
+   },
+   "pat": {
+    "now": 219.84,
+    "then": null,
+    "chg": 72.56
+   },
+   "why": "Profit jumped, yet earnings per share slipped 1%.",
+   "src": [
+    {
+     "name": "Nairametrics",
+     "url": "https://nairametrics.com/2026/10/31/wema-banks-9m-pre-tax-profit-jumps-76-62-to-n258-64-billion-on-strong-interest-income/"
+    }
+   ],
+   "ceo": {
+    "name": "Moruf Oseni",
+    "url": "https://nairametrics.com/2026/12/10/the-most-powerful-people-controlling-nigerian-banks/",
+    "note": null
+   },
+   "calls": [],
+   "about": "Banking, including the ALAT digital bank.",
+   "secretary": {
+    "name": "Johnson Lebile",
+    "url": "https://www.wemabank.com/assets/AgmNoticeForWemaBank-B1yaa21x.pdf",
+    "note": "as of April 2026"
+   },
+   "registrar": {
+    "name": "Greenwich Registrars",
+    "url": "https://www.wemabank.com/assets/AgmNoticeForWemaBank-B1yaa21x.pdf",
+    "note": null
+   },
+   "ir": null
+  },
+  {
+   "t": "SEPLAT",
+   "name": "Seplat Energy",
+   "sector": "Oil and gas",
+   "motif": [
+    "drop",
+    0
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 3780,
+    "then": 3360,
+    "chg": 12.51
+   },
+   "pbt": {
+    "now": 1340,
+    "then": 878.99,
+    "chg": 52.75
+   },
+   "pat": {
+    "now": 355.55,
+    "then": 146.64,
+    "chg": null
+   },
+   "why": "Stronger oil prices and higher output more than doubled profit after tax.",
+   "src": [
+    {
+     "name": "Nairametrics",
+     "url": "https://nairametrics.com/2026/10/29/seplat-energys-9m-pre-tax-profit-rises-52-75-to-n1-34-trillion-declares-dividend/"
+    }
+   ],
+   "ceo": {
+    "name": "Effiong Okon",
+    "url": "https://nairametrics.com/2026/11/01/meet-the-ceos-leading-nigerias-seven-listed-oil-and-gas-companies/",
+    "note": "since 1 August 2026"
+   },
+   "calls": [],
+   "about": "Produces oil and gas.",
+   "secretary": {
+    "name": "Edith Onwuchekwa",
+    "url": "https://nairametrics.com/2026/04/30/meet-company-secretaries-of-the-top-10-largest-ngx-companies-by-market-cap/",
+    "note": "as of April 2026"
+   },
+   "registrar": {
+    "name": "DataMax Registrars",
+    "url": "https://nairametrics.com/2026/05/15/see-the-registrars-handling-may-2026-dividend-payments/",
+    "note": null
+   },
+   "ir": null
+  },
+  {
+   "t": "AIRTELAFRI",
+   "name": "Airtel Africa",
+   "sector": "Telecoms",
+   "motif": [
+    "signal",
+    1
+   ],
+   "cur": "$",
+   "period": "Six months to 30 September 2026",
+   "rev": {
+    "now": 3823,
+    "then": 2982,
+    "chg": null
+   },
+   "pbt": null,
+   "pat": {
+    "now": 452,
+    "then": 376,
+    "chg": 20.5
+   },
+   "why": "Revenue rose 28.2% as customers reached 193.9 million. Its year ends in March.",
+   "src": [
+    {
+     "name": "Airtel Africa",
+     "url": "https://cdn-webportal.airtelstream.net/website/investor/main/pdf/Q2-2027/Press-release-H127_FINAL.pdf"
+    }
+   ],
+   "ceo": {
+    "name": "Sunil Taldar",
+    "url": "https://nairametrics.com/2026/09/06/meet-10-ceos-behind-africas-most-valuable-listed-companies/",
+    "note": "as of September 2026"
+   },
+   "calls": [],
+   "about": "Mobile calls, data and mobile money across Africa.",
+   "secretary": {
+    "name": "Simon O’Hara",
+    "url": "https://cdn-webportal.airtelstream.net/website/investor/main/pdf/AR2026/Airtel_Africa_NoM_2026.pdf",
+    "note": "as of June 2026"
+   },
+   "registrar": {
+    "name": "Coronation Registrars (Nigeria)",
+    "url": "https://cdn-webportal.airtelstream.net/website/investor/main/pdf/AR2026/Airtel_Africa_NoM_2026.pdf",
+    "note": null,
+    "email": "customercare@coronationregistrars.com"
+   },
+   "ir": {
+    "name": "investor.relations@africa.airtel.com",
+    "url": "https://cdn-webportal.airtelstream.net/website/investor/main/pdf/Q2-2027/Press-release-H127_FINAL.pdf",
+    "note": null
+   }
+  },
+  {
+   "t": "ARADEL",
+   "name": "Aradel Holdings",
+   "sector": "Oil and gas",
+   "motif": [
+    "drop",
+    1
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 3950,
+    "then": 538.81,
+    "chg": null
+   },
+   "pbt": {
+    "now": 764.71,
+    "then": 300.68,
+    "chg": null
+   },
+   "pat": {
+    "now": 43.3,
+    "then": 245.12,
+    "chg": null
+   },
+   "why": "Revenue grew sevenfold, but costs of the Renaissance deal and higher taxes ate most of the profit.",
+   "src": [
+    {
+     "name": "Nairametrics",
+     "url": "https://nairametrics.com/2026/11/02/aradels-9m-revenue-hits-n3-95-trillion-pre-tax-profit-rises-154-declares-interim-dividend/"
+    }
+   ],
+   "ceo": {
+    "name": "Adegbite Falade",
+    "url": "https://nairametrics.com/2026/11/01/meet-the-ceos-leading-nigerias-seven-listed-oil-and-gas-companies/",
+    "note": null
+   },
+   "calls": [],
+   "about": "Produces oil and gas, and refines some of it.",
+   "secretary": {
+    "name": "Titilola Omisore",
+    "url": "https://nairametrics.com/2026/04/30/meet-company-secretaries-of-the-top-10-largest-ngx-companies-by-market-cap/",
+    "note": "as of April 2026"
+   },
+   "registrar": null,
+   "ir": null
+  },
+  {
+   "t": "NB",
+   "name": "Nigerian Breweries",
+   "sector": "Consumer goods",
+   "motif": [
+    "bottle",
+    0
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 1100,
+    "then": null,
+    "chg": 5.38
+   },
+   "pbt": {
+    "now": 171.68,
+    "then": null,
+    "chg": 32.6
+   },
+   "pat": {
+    "now": 114.1,
+    "then": 85.51,
+    "chg": null
+   },
+   "why": "Its first third-quarter profit since 2022.",
+   "src": [
+    {
+     "name": "Nairametrics, results",
+     "url": "https://nairametrics.com/2026/12/14/these-are-the-most-profitable-listed-consumer-goods-companies-in-nigeria-in-9m-2026/"
+    },
+    {
+     "name": "Nairametrics, brewers",
+     "url": "https://nairametrics.com/2026/10/29/nigerian-breweries-guinness-and-international-breweries-a-recovery-with-a-catch/"
+    }
+   ],
+   "ceo": {
+    "name": "Thibaut Boidin",
+    "url": "https://nairametrics.com/2026/05/13/ceos-behind-nigerias-most-profitable-manufacturing-companies/",
+    "note": "as of May 2026"
+   },
+   "calls": [],
+   "about": "Brews Star, Gulder, Maltina and other drinks.",
+   "secretary": {
+    "name": "Uaboi Agbebaku",
+    "url": "https://nairametrics.com/2026/09/10/nigerian-consumer-goods-firms-are-earning-less-in-dollars-than-before-the-2023-reforms/",
+    "note": "as of September 2026"
+   },
+   "registrar": {
+    "name": "First Registrars & Investor Services",
+    "url": "https://www.nbplc.com/storage/2026/04/NB-ANNUAL-REPORT-doc-1.pdf",
+    "note": null
+   },
+   "ir": null
+  },
+  {
+   "t": "PRESCO",
+   "name": "Presco",
+   "sector": "Agriculture",
+   "motif": [
+    "frond",
+    0
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 276.54,
+    "then": 274.5,
+    "chg": null
+   },
+   "pbt": {
+    "now": 151.48,
+    "then": null,
+    "chg": 8.5
+   },
+   "pat": {
+    "now": 111.18,
+    "then": null,
+    "chg": 0.4
+   },
+   "why": "Net profit was nearly flat, though third-quarter profit rebounded 32%.",
+   "src": [
+    {
+     "name": "ThisDay",
+     "url": "https://www.thisdaylive.com/2026/11/05/presco-grows-profit-by-8-5-to-n151-5bn-in-nine-months/"
+    },
+    {
+     "name": "Nairametrics",
+     "url": "https://nairametrics.com/2026/12/14/okomu-presco-face-more-pain-amid-palm-oil-supply-glut/"
+    }
+   ],
+   "ceo": {
+    "name": "Gangadhar Shetty",
+    "url": "https://nairametrics.com/2026/12/22/new-ceos-chairman-set-to-take-over-at-ngx-listed-companies-in-2027/",
+    "note": "from 1 January 2027"
+   },
+   "calls": [],
+   "about": "Grows oil palm and makes palm oil.",
+   "secretary": {
+    "name": "Frederick Ichekwai",
+    "url": "https://www.presco-plc.com/prescoPLC/assets/File/Audited%20Financial%20Statements.pdf",
+    "note": "as of April 2026"
+   },
+   "registrar": {
+    "name": "First Registrars & Investor Services",
+    "url": "https://www.presco-plc.com/prescoPLC/assets/File/11-11-2025%20Presco%20PLC%20-%20Rights%20Issue.pdf",
+    "note": "as of November 2025"
+   },
+   "ir": null
+  },
+  {
+   "t": "NESTLE",
+   "name": "Nestlé Nigeria",
+   "sector": "Consumer goods",
+   "motif": [
+    "grain",
+    1
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 976.53,
+    "then": 884.54,
+    "chg": null
+   },
+   "pbt": {
+    "now": 193.88,
+    "then": 127.96,
+    "chg": null
+   },
+   "pat": {
+    "now": 103.37,
+    "then": 72.48,
+    "chg": null
+   },
+   "why": "Net finance costs fell 73%, helped by exchange-rate gains.",
+   "src": [
+    {
+     "name": "Nairametrics",
+     "url": "https://nairametrics.com/2026/10/29/nestle-nigerias-9m-pre-tax-profit-jumps-51-5-to-n193-88-billion-as-net-finance-costs-fall-73/"
+    }
+   ],
+   "ceo": {
+    "name": "Wassim Elhusseini",
+    "url": "https://nairametrics.com/2026/09/13/top-10-longest-serving-ceos-on-the-ngx-30/",
+    "note": "as of September 2026"
+   },
+   "calls": [],
+   "about": "Makes Milo, Maggi, Golden Morn and other foods.",
+   "secretary": null,
+   "registrar": {
+    "name": "Greenwich Registrars",
+    "url": "https://greenwichregistrars.com/clients/nestle-nigeria-plc/",
+    "note": null
+   },
+   "ir": null
+  },
+  {
+   "t": "TRANSCORP",
+   "name": "Transcorp",
+   "sector": "Conglomerates",
+   "motif": [
+    "weave",
+    0
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 357.38,
+    "then": 412.43,
+    "chg": null
+   },
+   "pbt": {
+    "now": 111.39,
+    "then": 124.52,
+    "chg": null
+   },
+   "pat": {
+    "now": 75.09,
+    "then": 91.41,
+    "chg": null
+   },
+   "why": "Power and hotel income fell, and profit went with it.",
+   "src": [
+    {
+     "name": "Nairametrics",
+     "url": "https://nairametrics.com/2026/10/27/__trashed-30/"
+    }
+   ],
+   "ceo": {
+    "name": "Owen Omogiafo",
+    "url": "https://www.thisdaylive.com/2026/10/28/transcorp-group-delivers-n111-4bn-pbt-in-nine-months-of-2026/",
+    "note": null
+   },
+   "calls": [],
+   "about": "Owns power and hotel businesses.",
+   "secretary": {
+    "name": "Atinuke Kolade",
+    "url": "https://economypost.ng/business/arts-and-entertainment/transcorp-adjusts-dividend-agm-dates-as-shareholders-set-for-n2-total-payout/2026/04/09/",
+    "note": "as of April 2026"
+   },
+   "registrar": {
+    "name": "Africa Prudential",
+    "url": "https://economypost.ng/business/arts-and-entertainment/transcorp-adjusts-dividend-agm-dates-as-shareholders-set-for-n2-total-payout/2026/04/09/",
+    "note": null,
+    "email": "cxc@africaprudential.com"
+   },
+   "ir": null
+  },
+  {
+   "t": "TRANSPOWER",
+   "name": "Transcorp Power",
+   "sector": "Power",
+   "motif": [
+    "bolt",
+    0
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 266.1,
+    "then": 308.5,
+    "chg": null
+   },
+   "pbt": {
+    "now": 83.1,
+    "then": 91.18,
+    "chg": null
+   },
+   "pat": null,
+   "why": "Vandalised lines, tight gas supply and late turbine parts cut output.",
+   "src": [
+    {
+     "name": "ThisDay",
+     "url": "https://www.thisdaylive.com/2026/10/23/transcorp-power-posts-resilient-q3-2026-performance/"
+    }
+   ],
+   "ceo": {
+    "name": "Peter Ikenga",
+    "url": "https://www.thisdaylive.com/2026/10/23/transcorp-power-posts-resilient-q3-2026-performance/",
+    "note": null
+   },
+   "calls": [],
+   "about": "Generates electricity at Ughelli, Delta State.",
+   "secretary": {
+    "name": "Atinuke Kolade",
+    "url": "https://www.worldstagenews.com/transcorp-power-announces-closed-period-ahead-of-2026-audited-financial-statements/",
+    "note": "as of December 2026"
+   },
+   "registrar": {
+    "name": "Africa Prudential",
+    "url": "https://transcorppower.com/tpp/wp-content/uploads/sites/2/2026/02/TPP-FY25-Signed.pdf",
+    "note": null,
+    "email": "cxc@africaprudential.com"
+   },
+   "ir": {
+    "name": "Investor page",
+    "url": "https://transcorppower.com/tpp/investor-relations/",
+    "note": null
+   }
+  },
+  {
+   "t": "INTBREW",
+   "name": "International Breweries",
+   "sector": "Consumer goods",
+   "motif": [
+    "bottle",
+    1
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 482.61,
+    "then": null,
+    "chg": 2.12
+   },
+   "pbt": null,
+   "pat": {
+    "now": 54.51,
+    "then": 57.83,
+    "chg": null
+   },
+   "why": "Sales rose 2.1%, but net profit slipped 5.7%.",
+   "src": [
+    {
+     "name": "Nairametrics",
+     "url": "https://nairametrics.com/2026/12/14/these-are-the-most-profitable-listed-consumer-goods-companies-in-nigeria-in-9m-2026/"
+    }
+   ],
+   "ceo": {
+    "name": "Nicholas Kade",
+    "url": "https://newtelegraphng.com/new-leadership-takes-over-international-breweries-as-coutino-steps-down/",
+    "note": "since 1 March 2026"
+   },
+   "calls": [],
+   "about": "Brews Trophy, Hero and other drinks.",
+   "secretary": {
+    "name": "Temitope Oluwatosin",
+    "url": "https://www.worldstagenews.com/international-breweries-announces-board-meeting-date-and-trading-suspension/",
+    "note": "as of September 2026"
+   },
+   "registrar": null,
+   "ir": null
+  },
+  {
+   "t": "OKOMUOIL",
+   "name": "Okomu Oil Palm",
+   "sector": "Agriculture",
+   "motif": [
+    "frond",
+    1
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 184.35,
+    "then": null,
+    "chg": null
+   },
+   "pbt": null,
+   "pat": {
+    "now": 43.69,
+    "then": null,
+    "chg": -27.6
+   },
+   "why": "Costlier imported fertiliser squeezed margins.",
+   "src": [
+    {
+     "name": "Nairametrics",
+     "url": "https://nairametrics.com/2026/12/14/okomu-presco-face-more-pain-amid-palm-oil-supply-glut/"
+    }
+   ],
+   "ceo": {
+    "name": "Graham Hefer",
+    "url": "https://nairametrics.com/2026/09/13/top-10-longest-serving-ceos-on-the-ngx-30/",
+    "note": "as of September 2026"
+   },
+   "calls": [],
+   "about": "Grows oil palm and rubber in Edo State.",
+   "secretary": {
+    "name": "P.C. Obi & Co.",
+    "url": "https://okomunigeria.com/wp-content/uploads/2026/03/Financial-Statement-full-year-ended.pdf",
+    "note": "as of March 2026"
+   },
+   "registrar": {
+    "name": "CardinalStone Registrars",
+    "url": "https://okomunigeria.com/wp-content/uploads/2026/03/Financial-Statement-full-year-ended.pdf",
+    "note": null
+   },
+   "ir": null
+  },
+  {
+   "t": "GUINNESS",
+   "name": "Guinness Nigeria",
+   "sector": "Consumer goods",
+   "motif": [
+    "bottle",
+    2
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 403.33,
+    "then": null,
+    "chg": 20.37
+   },
+   "pbt": {
+    "now": 61.65,
+    "then": null,
+    "chg": 55.34
+   },
+   "pat": {
+    "now": 40.69,
+    "then": 26.59,
+    "chg": null
+   },
+   "why": "Finance costs fell to ₦5.8bn from ₦15.3bn as exchange losses ended.",
+   "src": [
+    {
+     "name": "Nairametrics, results",
+     "url": "https://nairametrics.com/2026/12/14/these-are-the-most-profitable-listed-consumer-goods-companies-in-nigeria-in-9m-2026/"
+    },
+    {
+     "name": "Nairametrics, brewers",
+     "url": "https://nairametrics.com/2026/10/29/nigerian-breweries-guinness-and-international-breweries-a-recovery-with-a-catch/"
+    }
+   ],
+   "ceo": {
+    "name": "Girish Sharma",
+    "url": "https://nairametrics.com/2026/05/13/ceos-behind-nigerias-most-profitable-manufacturing-companies/",
+    "note": "as of May 2026"
+   },
+   "calls": [],
+   "about": "Brews Guinness, Malta Guinness and other drinks.",
+   "secretary": {
+    "name": "Abimbola Ajibola-Jimoh",
+    "url": "https://www.guinness-nigeria.com/wp-content/uploads/2026/03/guinness-nigeria-annual-report-2025-3.pdf",
+    "note": "as of the 2025 annual report"
+   },
+   "registrar": {
+    "name": "Veritas Registrars",
+    "url": "https://www.guinness-nigeria.com/wp-content/uploads/2026/03/guinness-nigeria-annual-report-2025-3.pdf",
+    "note": null,
+    "email": "enquiry@veritasregistrars.com"
+   },
+   "ir": null
+  },
+  {
+   "t": "UNILEVER",
+   "name": "Unilever Nigeria",
+   "sector": "Consumer goods",
+   "motif": [
+    "bubble",
+    0
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 184.01,
+    "then": null,
+    "chg": 18.4
+   },
+   "pbt": {
+    "now": 45.58,
+    "then": null,
+    "chg": 21.82
+   },
+   "pat": {
+    "now": 26.4,
+    "then": 21.98,
+    "chg": null
+   },
+   "why": "Profit after tax rose 20% as sales grew 18%.",
+   "src": [
+    {
+     "name": "Nairametrics",
+     "url": "https://nairametrics.com/2026/12/14/these-are-the-most-profitable-listed-consumer-goods-companies-in-nigeria-in-9m-2026/"
+    }
+   ],
+   "ceo": {
+    "name": "Tobi Adeniyi",
+    "url": "https://nairametrics.com/2026/01/23/meet-the-ceos-powering-nigerias-top-consumer-goods-stocks-of-2025/",
+    "note": "as of January 2026"
+   },
+   "calls": [],
+   "about": "Makes foods and personal care products.",
+   "secretary": {
+    "name": "Peter Dada",
+    "url": "https://economypost.ng/business/real-sector-and-manufacturing/unilever-nigeria-to-pay-n2-interim-dividend-per-share-on-november-18/2026/10/23/",
+    "note": "as of October 2026"
+   },
+   "registrar": {
+    "name": "Greenwich Registrars",
+    "url": "https://economypost.ng/business/real-sector-and-manufacturing/unilever-nigeria-to-pay-n2-interim-dividend-per-share-on-november-18/2026/10/23/",
+    "note": null
+   },
+   "ir": null
+  },
+  {
+   "t": "CADBURY",
+   "name": "Cadbury Nigeria",
+   "sector": "Consumer goods",
+   "motif": [
+    "bubble",
+    1
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 126.69,
+    "then": null,
+    "chg": 6.24
+   },
+   "pbt": {
+    "now": 14.48,
+    "then": null,
+    "chg": null
+   },
+   "pat": {
+    "now": 10.14,
+    "then": 9.68,
+    "chg": null
+   },
+   "why": "A steady nine months: profit up 4.8% on sales up 6.2%.",
+   "src": [
+    {
+     "name": "Nairametrics",
+     "url": "https://nairametrics.com/2026/12/14/these-are-the-most-profitable-listed-consumer-goods-companies-in-nigeria-in-9m-2026/"
+    }
+   ],
+   "ceo": {
+    "name": "Ayman Gaafar",
+    "url": "https://nairametrics.com/2026/05/13/cadbury-nigeria-announces-ayman-gaafar-as-new-managing-director/",
+    "note": "since 15 May 2026"
+   },
+   "calls": [],
+   "about": "Makes Bournvita, TomTom and other foods.",
+   "secretary": {
+    "name": "Afolasade Olowe",
+    "url": "https://www.worldstagenews.com/cadbury-nigeria-announces-board-meeting-date-and-trading-restrictions-ahead-of-q3-2026-results/",
+    "note": "as of October 2026"
+   },
+   "registrar": null,
+   "ir": null
+  },
+  {
+   "t": "GEREGU",
+   "name": "Geregu Power",
+   "sector": "Power",
+   "motif": [
+    "bolt",
+    1
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": {
+    "now": 25.35,
+    "then": 131.47,
+    "chg": null
+   },
+   "pbt": {
+    "now": 7.55,
+    "then": 37.46,
+    "chg": null
+   },
+   "pat": {
+    "now": 5.89,
+    "then": 25.1,
+    "chg": null
+   },
+   "why": "Revenue fell 81% and pre-tax profit fell 80%.",
+   "src": [
+    {
+     "name": "Nairametrics",
+     "url": "https://nairametrics.com/2026/10/31/geregu-powers-9m-pre-tax-profit-falls-79-85-despite-beating-q3-forecast/"
+    }
+   ],
+   "ceo": {
+    "name": "Abubakar Ibrahim",
+    "url": "https://nairametrics.com/2026/12/15/geregu-power-appoints-abubakar-ibrahim-as-ceo-names-mohammed-jaoji-cto/",
+    "note": "named 15 December 2026"
+   },
+   "calls": [],
+   "about": "Generates electricity in Kogi State.",
+   "secretary": {
+    "name": "Gbeminiyi Shoda",
+    "url": "https://economypost.ng/business/energy-and-power/geregu-power-declares-n9-dividend-appoints-new-directors-at-agm/2026/07/02/",
+    "note": "as of July 2026"
+   },
+   "registrar": null,
+   "ir": null
+  },
+  {
+   "t": "OANDO",
+   "name": "Oando",
+   "sector": "Oil and gas",
+   "motif": [
+    "drop",
+    2
+   ],
+   "cur": "₦",
+   "period": "Nine months to 30 September 2026",
+   "rev": null,
+   "pbt": null,
+   "pat": null,
+   "why": "Selling ₦203.8bn of new shares. Nine-month figures are not collected yet.",
+   "src": [
+    {
+     "name": "Oando",
+     "url": "https://oandoplc.com/press-release/oando-plc-announces-final-terms-and-timetable-for-n203-8-billion-rights-issue"
+    }
+   ],
+   "ceo": {
+    "name": "Wale Tinubu",
+    "url": "https://nairametrics.com/2026/09/13/top-10-longest-serving-ceos-on-the-ngx-30/",
+    "note": "as of September 2026"
+   },
+   "calls": [],
+   "about": "Produces and trades oil and gas.",
+   "secretary": {
+    "name": "Folasade Ibidapo-Obe",
+    "url": "https://oandoplc.com/press-release/oando-plc-announces-final-terms-and-timetable-for-n203-8-billion-rights-issue",
+    "note": null
+   },
+   "registrar": {
+    "name": "First Registrars & Investor Services",
+    "url": "https://oandoplc.com/press-release/oando-plc-announces-final-terms-and-timetable-for-n203-8-billion-rights-issue",
+    "note": null
+   },
+   "ir": null
+  }
+ ],
+ "events": [
+  {
+   "t": "PRESCO",
+   "date": "2027-01-01",
+   "kind": "leader",
+   "text": "Gangadhar Shetty takes over as chief executive",
+   "url": "https://nairametrics.com/2026/12/22/new-ceos-chairman-set-to-take-over-at-ngx-listed-companies-in-2027/",
+   "id": "PRESCO2027-01-01"
+  },
+  {
+   "t": "SEPLAT",
+   "date": "2027-01-01",
+   "kind": "leader",
+   "text": "Tony Elumelu takes over as chairman",
+   "url": "https://nairametrics.com/2026/12/22/new-ceos-chairman-set-to-take-over-at-ngx-listed-companies-in-2027/",
+   "id": "SEPLAT2027-01-01"
+  },
+  {
+   "t": "DANGREF",
+   "date": "2027-01-15",
+   "kind": "dividend",
+   "text": "Last day to be on the register for the ₦16 interim dividend",
+   "url": "https://refinery.dangote.com/interim-dividend-page/",
+   "id": "DANGREF2027-01-15"
+  },
+  {
+   "t": "OANDO",
+   "date": "2027-01-15",
+   "kind": "capital",
+   "text": "Rights issue closes for Nigerian shareholders",
+   "url": "https://oandoplc.com/press-release/oando-plc-announces-final-terms-and-timetable-for-n203-8-billion-rights-issue",
+   "id": "OANDO2027-01-15"
+  },
+  {
+   "t": "GTCO",
+   "date": "2027-01-26",
+   "kind": "results",
+   "text": "Board meets on audited 2026 accounts",
+   "url": "https://www.worldstagenews.com/gtco-sets-january-26-2027-board-meeting-to-consider-fy-2026-audited-accounts-and-dividend/",
+   "fy": true,
+   "id": "GTCO2027-01-26"
+  },
+  {
+   "t": "ZENITHBANK",
+   "date": "2027-01-28",
+   "kind": "results",
+   "text": "Board meets on audited 2026 accounts and the final dividend",
+   "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/zenith-bank-stock-sets-board-meeting-for-dividend-proposal/70680222",
+   "fy": true,
+   "id": "ZENITHBANK2027-01-28"
+  },
+  {
+   "t": "DANGREF",
+   "date": "2027-01-29",
+   "kind": "dividend",
+   "text": "₦16 interim dividend is paid",
+   "url": "https://refinery.dangote.com/interim-dividend-page/",
+   "id": "DANGREF2027-01-29"
+  },
+  {
+   "t": "AIRTELAFRI",
+   "date": "2027-01-29",
+   "kind": "results",
+   "text": "Results for October to December 2026",
+   "url": "https://www.airtel.africa/financial-calendar",
+   "id": "AIRTELAFRI2027-01-29"
+  },
+  {
+   "t": "OANDO",
+   "date": "2027-02-08",
+   "kind": "capital",
+   "text": "Rights issue shares allotted and listed in Lagos, if regulators clear it",
+   "url": "https://oandoplc.com/press-release/oando-plc-announces-final-terms-and-timetable-for-n203-8-billion-rights-issue",
+   "id": "OANDO2027-02-08"
+  },
+  {
+   "t": "UBA",
+   "date": "2027-02-18",
+   "kind": "results",
+   "text": "Board meets on audited 2026 accounts",
+   "url": "https://www.worldstagenews.com/uba-schedules-board-meeting-for-2026-audited-results-declares-closed-period/",
+   "fy": true,
+   "id": "UBA2027-02-18"
+  },
+  {
+   "t": "MTNN",
+   "date": "2027-02-24",
+   "kind": "results",
+   "text": "Board meets on audited 2026 accounts",
+   "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/mtn-nigeria-stock-sets-february-2027-board-meeting/70698354",
+   "fy": true,
+   "id": "MTNN2027-02-24"
+  },
+  {
+   "t": "ACCESSCORP",
+   "date": "2027-02-25",
+   "kind": "results",
+   "text": "Board meets on audited 2026 accounts",
+   "url": "https://www.worldstagenews.com/access-holdings-schedules-board-meeting-for-2026-full-year-results-declares-closed-period/",
+   "fy": true,
+   "id": "ACCESSCORP2027-02-25"
+  },
+  {
+   "t": "DANGCEM",
+   "date": "2027-02-25",
+   "kind": "results",
+   "text": "Board meets on audited 2026 accounts",
+   "url": "https://www.worldstagenews.com/dangote-cement-schedules-2026-financial-statements-board-meeting-announces-closed-trading-period/",
+   "fy": true,
+   "id": "DANGCEM2027-02-25"
+  },
+  {
+   "t": "AIRTELAFRI",
+   "date": "2027-05-13",
+   "kind": "results",
+   "text": "Results for the year to March 2027",
+   "url": "https://www.airtel.africa/financial-calendar",
+   "id": "AIRTELAFRI2027-05-13"
+  }
+ ],
+ "deadlines": [
+  {
+   "date": "2027-03-31",
+   "text": "Last day to file audited 2026 accounts, for companies whose year ends in December",
+   "url": "https://doclib.ngxgroup.com/regulation-site/IssuersRules/Rules%20on%20Filing%20of%20Accounts%20and%20Treatment%20of%20Default%20Filings.pdf"
+  },
+  {
+   "date": "2027-04-30",
+   "text": "Last day to file January to March accounts",
+   "url": "https://doclib.ngxgroup.com/regulation-site/IssuersRules/Rules%20on%20Filing%20of%20Accounts%20and%20Treatment%20of%20Default%20Filings.pdf"
+  }
+ ],
+ "plans": [
+  {
+   "t": "HBMNG",
+   "when": "January to March 2027",
+   "text": "Bigger cement plants at Sagamu and Ashaka, adding 5.5 million tonnes a year between them.",
+   "url": "https://nairametrics.com/2026/11/24/hbm-nigeria-records-19-revenue-growth-pat-rises-31-to-n272bn-in-9m-2026/"
+  },
+  {
+   "t": "DANGREF",
+   "when": "For 2026",
+   "text": "At least ₦5 trillion in total dividends, Aliko Dangote says, including the ₦16 interim.",
+   "url": "https://www.primebusiness.africa/dangote-refinery-declares-%E2%82%A616-interim-dividend-projects-%E2%82%A65trn-shareholder-payout/"
+  },
+  {
+   "t": "DANGCEM",
+   "when": "During 2027",
+   "text": "A 6-million-tonne cement plant at Itori, after HBM’s expansions.",
+   "url": "https://nairametrics.com/2026/10/30/dangote-cement-bua-cement-and-hbm-nigeria-the-cracks-beneath-the-profits/"
+  },
+  {
+   "t": "BUACEMENT",
+   "when": "No date given",
+   "text": "Growing from 17 to 20 million tonnes of cement a year.",
+   "url": "https://nairametrics.com/2026/10/30/dangote-cement-bua-cement-and-hbm-nigeria-the-cracks-beneath-the-profits/"
+  }
+ ],
+ "site": "https://plugportal.github.io/earnings-ledger/"
+}
