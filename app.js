@@ -4,7 +4,7 @@ const pad = n => String(n).padStart(2, '0'), iso = d => `${d.getFullYear()}-${pa
 const fmt = (s, o = {weekday: 'long', day: 'numeric', month: 'long'}) => day(s).toLocaleDateString('en-GB', o).replace(',', ''), short = s => fmt(s, {day: 'numeric', month: 'short', year: 'numeric'});
 const today = iso(new Date()), until = s => Math.round((day(s) - day(today)) / 864e5), days = n => n === 0 ? 'today' : n === 1 ? 'tomorrow' : `in ${n} days`;
 const store = (k, d) => { try { return JSON.parse(localStorage.getItem('ne-' + k)) ?? d; } catch { return d; } }, keep = (k, v) => { try { localStorage.setItem('ne-' + k, JSON.stringify(v)); } catch {} };
-let wear, D, by, follow = new Set(store('follow', [])), calls = store('calls', {}), month, picked, sort = 'size', sector = '', all = false;
+let wear, D, by, follow = new Set(store('follow', [])), calls = {}, month, picked, sort = 'size', sector = '', all = false;
 const money = (v, c = '₦') => { const a = Math.abs(v), t = c === '₦' && a >= 1000, n = t ? a / 1000 : a; return (v < 0 ? '−' : '') + c + n.toLocaleString('en', {maximumFractionDigits: t ? 2 : 1}) + (t ? 'tn' : c === '$' ? 'm' : 'bn'); };
 const change = x => !x ? null : x.chg ?? (x.then > 0 ? (x.now / x.then - 1) * 100 : null), pct = p => `${p < 0 ? 'down' : 'up'} ${Math.abs(p).toFixed(Math.abs(p) < 10 ? 1 : 0)}%`;
 const said = x => !x ? '' : x.then < 0 ? 'was a loss' : change(x) == null ? '' : pct(change(x));
@@ -38,10 +38,30 @@ function mine() {
   const a = ahead().filter(e => follow.has(e.t)), quiet = [...follow].filter(t => by[t] && !a.some(e => e.t === t));
   $('#mine').innerHTML = !follow.size ? '' : `<section class="mine"><div class="wrap"><h2>Your dates</h2>${a.length ? `<ul>${a.map(e => `<li>${tile(e.t)}<div><h3>${link(e.t)}, ${days(until(e.date))}</h3><p class="small">${short(e.date)}. ${esc(e.text)}</p></div></li>`).join('')}</ul>` : ''}${quiet.length ? `<p class="muted" style="margin-top:var(--s6)">No date announced yet for ${quiet.map(link).join(', ')}.</p>` : ''}</div></section>`;
 }
+// Calls close when the board's day begins. Each is scored once data.json holds the outcome.
+Object.entries(store('calls', {})).forEach(([k, v]) => { if (v) calls[/-\d{4}$/.test(k) ? k : k + '-2026'] = v; });
+const callKey = e => `${e.t}-${e.fy}`;
+function callState(e) {
+  const o = (D.outcomes || []).find(o => o.t === e.t && o.year === e.fy), pick = calls[callKey(e)];
+  if (!o) return {pick, state: e.date > today ? 'open' : 'waiting'};
+  const went = o.now > o.then ? 'up' : o.now < o.then ? 'down' : 'level';
+  return {pick, o, went, state: !pick ? 'missed' : went === 'level' ? 'void' : pick === went ? 'right' : 'wrong'};
+}
+function tally() {
+  const a = D.events.filter(e => e.fy).map(e => ({e, ...callState(e)})), done = a.filter(x => x.state === 'right' || x.state === 'wrong').sort((x, y) => x.e.date.localeCompare(y.e.date));
+  let run = 0; for (const x of [...done].reverse()) { if (x.state !== 'right') break; run++; }
+  return {all: a, done, right: done.filter(x => x.state === 'right').length, run};
+}
 function callList() {
-  const a = ahead().filter(e => e.fy), n = a.filter(e => calls[e.t]).length;
-  $('#calls').innerHTML = !a.length ? '<p>No full-year results are scheduled right now. New ones appear here as boards announce their dates.</p>' : `<ul class="calls">${a.map(e => { const c = by[e.t], k = calls[e.t]; return `<li>${tile(e.t)}<div class="body"><h3>${esc(c.name)}: will 2026 profit beat 2025?</h3><p>Board meets ${short(e.date)}. After nine months, profit after tax was ${money(c.pat.now, c.cur)}, ${said(c.pat)} on a year earlier.</p><div class="pick" role="group" aria-label="Your call on ${esc(c.name)}"><button data-call="${e.t}" data-v="up" aria-pressed="${k === 'up'}">Yes, higher</button><button data-call="${e.t}" data-v="down" aria-pressed="${k === 'down'}">No, lower</button></div>${k ? `<p class="small muted">You said ${k === 'up' ? 'higher' : 'lower'}. Come back after ${fmt(e.date, {day: 'numeric', month: 'long'})} to see if you were right.</p>` : ''}</div></li>`; }).join('')}</ul>`;
-  $('#score').textContent = n ? `You have called ${n} of ${a.length}. Your calls are saved on this device only.` : 'Pick a side on each one. Your calls are saved on this device only.';
+  const {all: a, done, right, run} = tally(), open = a.filter(x => x.state === 'open'), made = open.filter(x => x.pick).length, wait = a.filter(x => x.state === 'waiting'), over = a.filter(x => x.o).sort((x, y) => y.e.date.localeCompare(x.e.date)), word = v => v === 'up' ? 'higher' : v === 'down' ? 'lower' : 'level';
+  const line = x => { const c = by[x.e.t], y = x.e.fy, k = callKey(x.e);
+    if (x.state === 'open') return `<h3>${esc(c.name)}: will ${y} profit beat ${y - 1}?</h3><p>Board meets ${short(x.e.date)}. ${c.pat ? `After nine months, profit after tax was ${money(c.pat.now, c.cur)}, ${said(c.pat)} on a year earlier.` : ''}</p><div class="pick" role="group" aria-label="Your call on ${esc(c.name)}"><button data-call="${k}" data-v="up" aria-pressed="${x.pick === 'up'}">Yes, higher</button><button data-call="${k}" data-v="down" aria-pressed="${x.pick === 'down'}">No, lower</button></div>${x.pick ? `<p class="small muted">You said ${word(x.pick)}. You can change it until the end of ${fmt(iso(new Date(day(x.e.date) - 432e5)), {day: 'numeric', month: 'long'})}.</p>` : ''}`;
+    if (x.state === 'waiting') return `<h3>${esc(c.name)}: calls are closed</h3><p>The board’s date was ${short(x.e.date)}. The results are not in yet, or have not been added here.</p><p class="small muted">${x.pick ? `You said ${word(x.pick)}.` : 'You did not make a call.'}</p>`;
+    const mark = {right: 'You called it', wrong: 'Not this time', void: 'No winner', missed: 'You sat this one out'}[x.state];
+    return `<h3>${esc(c.name)}: ${mark}</h3><p>${y} profit after tax came in ${word(x.went)}: ${money(x.o.now, c.cur)}, from ${money(x.o.then, c.cur)} in ${y - 1}. ${src(x.o.url)}</p>${x.pick ? `<p class="small muted">You said ${word(x.pick)}.</p>` : ''}`; };
+  const list = (l, cls = '') => `<ul class="calls ${cls}">${l.map(x => `<li class="${x.state}"><div class="pic">${tile(x.e.t)}${x.state === 'right' || x.state === 'wrong' ? `<svg class="mark" viewBox="0 0 24 24" aria-hidden="true"><path d="${x.state === 'right' ? 'M5 12.5l4.5 4.5L19 7.5' : 'M6.5 6.5l11 11M17.5 6.5l-11 11'}"/></svg>` : ''}</div><div class="body">${line(x)}</div></li>`).join('')}</ul>`;
+  $('#calls').innerHTML = (done.length ? `<div class="tally"><p class="num">${right} of ${done.length}</p><div><p>${done.length === 1 ? (right ? 'Your first call was right.' : 'Your first call was wrong.') : `You called ${right} of ${done.length} right.`}${run > 1 ? ` That is ${run} in a row.` : ''}</p><button class="btn" data-share="score">Share my score</button></div></div>` : '') + (open.length ? list(open) : over.length || wait.length ? '' : '<p>No full-year results are scheduled right now. New ones appear here as boards announce their dates.</p>') + (wait.length ? `<h3 class="sub">Waiting for results</h3>${list(wait, 'flat')}` : '') + (over.length ? `<h3 class="sub">Results in</h3>${list(over, 'flat')}` : '');
+  $('#score').textContent = !open.length ? 'Calls are saved on this device only.' : made ? `You have called ${made} of the ${open.length} still open. Calls close when the board’s day begins, and are saved on this device only.` : 'Pick a side on each one before the board’s day begins. Your calls are saved on this device only.';
 }
 function race() {
   let a = D.companies.filter(c => c.pat && c.period.startsWith('Nine') && (!sector || c.sector === sector));
@@ -90,11 +110,12 @@ function route() {
 document.addEventListener('click', e => { const b = e.target.closest('button'); if (!b) return; const d = b.dataset;
   if (d.follow) { follow.has(d.follow) ? follow.delete(d.follow) : follow.add(d.follow); keep('follow', [...follow]); document.querySelectorAll(`[data-follow="${d.follow}"]`).forEach(x => { const on = follow.has(d.follow); x.textContent = on ? 'Following' : 'Follow'; x.setAttribute('aria-pressed', on); }); if ($('#mine')) { mine(); quilt(); } }
   if (d.act) return SHARE.act(d.act);
+  if (d.share === 'score') return SHARE.score(tally(), wear);
   if (d.share) return d.share === 'one' ? SHARE.one(d.t, wear) : d.share === 'month' ? SHARE.month(month, wear) : SHARE.week(picked, wear);
   if (d.wear) { setCloth(CLOTHS.find(c => c.id === d.wear)); cloth(); $('#top').scrollIntoView(); }
   if (d.go) { month = new Date(month.getFullYear(), month.getMonth() + +d.go, 1); setCloth(clothFor(month)); const p = iso(month).slice(0, 7); picked = D.events.concat(D.deadlines).map(x => x.date).filter(x => x.startsWith(p) && x >= today).sort()[0]; cloth(); ($(`[data-go="${d.go}"]:not(:disabled)`) || $('[data-go]:not(:disabled)')).focus(); }
   if (d.day) { picked = d.day; document.querySelectorAll('[data-day]').forEach(x => x.setAttribute('aria-pressed', x === b)); const p = $('.day'); p.outerHTML = `<div class="day in" aria-live="polite">${dayPanel()}</div>`; $('[data-share="week"]')?.toggleAttribute('hidden', !D.events.some(x => x.date === picked)); }
-  if (d.call) { calls[d.call] = calls[d.call] === d.v ? undefined : d.v; keep('calls', calls); callList(); $(`[data-call="${d.call}"][data-v="${d.v}"]`).focus(); }
+  if (d.call) { const e = D.events.find(x => x.fy && callKey(x) === d.call); if (callState(e).state !== 'open') return callList(); calls[d.call] === d.v ? delete calls[d.call] : calls[d.call] = d.v; keep('calls', calls); callList(); $(`[data-call="${d.call}"][data-v="${d.v}"]`).focus(); }
   if (d.sort) { sort = d.sort; document.querySelectorAll('[data-sort]').forEach(x => x.setAttribute('aria-pressed', x === b)); race(); }
   if (b.id === 'more') { all = true; race(); $('#race').children[12]?.querySelector('a').focus(); }
   if (d.jump) document.getElementById(d.jump).scrollIntoView({behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth'});

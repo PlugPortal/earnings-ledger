@@ -1621,7 +1621,7 @@
    "kind": "results",
    "text": "Board meets on audited 2026 accounts",
    "url": "https://www.worldstagenews.com/gtco-sets-january-26-2027-board-meeting-to-consider-fy-2026-audited-accounts-and-dividend/",
-   "fy": true,
+   "fy": 2026,
    "id": "GTCO2027-01-26"
   },
   {
@@ -1630,7 +1630,7 @@
    "kind": "results",
    "text": "Board meets on audited 2026 accounts and the final dividend",
    "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/zenith-bank-stock-sets-board-meeting-for-dividend-proposal/70680222",
-   "fy": true,
+   "fy": 2026,
    "id": "ZENITHBANK2027-01-28"
   },
   {
@@ -1663,7 +1663,7 @@
    "kind": "results",
    "text": "Board meets on audited 2026 accounts",
    "url": "https://www.worldstagenews.com/uba-schedules-board-meeting-for-2026-audited-results-declares-closed-period/",
-   "fy": true,
+   "fy": 2026,
    "id": "UBA2027-02-18"
   },
   {
@@ -1672,7 +1672,7 @@
    "kind": "results",
    "text": "Board meets on audited 2026 accounts",
    "url": "https://www.ad-hoc-news.de/boerse/news/nebenwerte/mtn-nigeria-stock-sets-february-2027-board-meeting/70698354",
-   "fy": true,
+   "fy": 2026,
    "id": "MTNN2027-02-24"
   },
   {
@@ -1681,7 +1681,7 @@
    "kind": "results",
    "text": "Board meets on audited 2026 accounts",
    "url": "https://www.worldstagenews.com/access-holdings-schedules-board-meeting-for-2026-full-year-results-declares-closed-period/",
-   "fy": true,
+   "fy": 2026,
    "id": "ACCESSCORP2027-02-25"
   },
   {
@@ -1690,7 +1690,7 @@
    "kind": "results",
    "text": "Board meets on audited 2026 accounts",
    "url": "https://www.worldstagenews.com/dangote-cement-schedules-2026-financial-statements-board-meeting-announces-closed-trading-period/",
-   "fy": true,
+   "fy": 2026,
    "id": "DANGCEM2027-02-25"
   },
   {
@@ -1740,5 +1740,6 @@
    "url": "https://nairametrics.com/2026/10/30/dangote-cement-bua-cement-and-hbm-nigeria-the-cracks-beneath-the-profits/"
   }
  ],
- "site": "https://plugportal.github.io/earnings-ledger/"
+ "site": "https://plugportal.github.io/earnings-ledger/",
+ "outcomes": []
 }

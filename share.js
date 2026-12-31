@@ -46,5 +46,12 @@ const SHARE = (() => {
   const month = (m, c) => { const p = iso(m).slice(0, 7), l = D.events.filter(e => e.date.startsWith(p)).sort((a, b) => a.date.localeCompare(b.date)), n = m.toLocaleDateString('en-GB', {month: 'long', year: 'numeric'}); return l.length && open(n, `${l.length} dates to watch on the Nigerian market in ${n}: ${[...new Set(l.map(e => by[e.t].name.replace(/ \(.*/, '')))].join(', ')}.`, () => period(n, l, c)); };
   const week = (d, c) => { const a = day(d); a.setDate(a.getDate() - (a.getDay() + 6) % 7); const b = new Date(a); b.setDate(b.getDate() + 6); const l = D.events.filter(e => e.date >= iso(a) && e.date <= iso(b)).sort((p, q) => p.date.localeCompare(q.date)), n = `Week of ${fmt(iso(a), {day: 'numeric', month: 'long'})}`; return l.length && open(n, `${n} on the Nigerian market: ${[...new Set(l.map(e => by[e.t].name.replace(/ \(.*/, '')))].join(', ')}.`, () => period(n, l, c)); };
   const one = (t, c) => { const k = by[t], m = k.pat || k.pbt; return open(k.name.replace(/ \(.*/, ''), m ? `${k.name.replace(/ \(.*/, '')} made ${money(m.now, k.cur)} ${k.pat ? 'after' : 'before'} tax in ${k.period.toLowerCase().replace('september', 'September')}${m.then < 0 ? ', after a loss a year earlier' : said(m) ? ', ' + said(m) + ' on a year earlier' : ''}.` : `${k.name}: ${k.why}`, () => company(t, c)); };
-  return {month, week, one, act};
+  async function scoreCard(t, c) {
+    const [el, x] = await base(c); x.fillStyle = '#c4d6cd'; x.font = txt(40); x.fillText('I called company profits before they came out', 70, 270); x.fillStyle = '#fff'; const big = `${t.right} of ${t.done.length}`; fit(x, big, W - 140, 220, 90); x.fillText(big, 58, 480); x.font = txt(44, 700); x.fillText(t.run > 1 ? `right, with ${t.run} in a row` : 'right', 70, 550);
+    const l = [...t.done].reverse().slice(0, 6); let y = 630;
+    for (const r of l) { x.drawImage(await motif(r.e.t, c), 70, y, 84, 84); x.fillStyle = '#fff'; x.font = txt(38, 700); x.fillText(by[r.e.t].name.replace(/ \(.*/, ''), 180, y + 38, 640); x.fillStyle = '#c4d6cd'; x.font = txt(29); x.fillText(`I said ${r.pick === 'up' ? 'higher' : 'lower'}. Profit came in ${r.went === 'up' ? 'higher' : 'lower'}.`, 180, y + 76); x.fillStyle = r.state === 'right' ? '#5fdcab' : '#c4d6cd'; x.font = txt(34, 700); x.textAlign = 'right'; x.fillText(r.state === 'right' ? 'Right' : 'Wrong', W - 70, y + 54); x.textAlign = 'left'; y += 100; }
+    return el;
+  }
+  const score = (t, c) => open('My score', `I called ${t.right} of ${t.done.length} Nigerian company profits right${t.run > 1 ? `, with ${t.run} in a row` : ''}. How would you do?`, () => scoreCard(t, c));
+  return {month, week, one, score, act};
 })();
